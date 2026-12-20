@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pt
+*.onnx
+*.mp4
+*.webm
+*.zip
+data/
+alerts/
+.env
+*.log

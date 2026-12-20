@@ -1,0 +1,5 @@
+ultralytics>=8.3,<9
+opencv-python>=4.8,<5
+easyocr>=1.7,<2
+requests>=2.23,<3
+lap>=0.5.12,<0.6

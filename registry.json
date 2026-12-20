@@ -1,0 +1,4 @@
+{
+  "DEMO123": {"type": "truck", "color": "blue", "brand": "Demo Motors", "model": "Cargo", "shape": "truck"},
+  "DEMO456": {"type": "car", "color": "white", "brand": "Demo Motors", "model": "City", "shape": "sedan"}
+}
